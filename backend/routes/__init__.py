@@ -1,0 +1,1 @@
+from ...api.predict import predict_bp

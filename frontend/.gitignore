@@ -1,0 +1,28 @@
+# Node Modules
+frontend/node_modules/
+
+# Python
+backend/__pycache__/
+backend/*.pyc
+
+# Virtual Environment
+backend/venv/
+venv/
+
+# Environment Variables
+.env
+frontend/.env
+backend/.env
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Build Files
+frontend/dist/
+
+# Python cache
+*.pkl
